@@ -9,7 +9,7 @@ enableRobotsTXT = true
 summaryLength = 30
 
 [params]
-  descricao = "Documentação pessoal de estudos técnicos em cibersegurança."
+  descricao = "Estudo documentado em cibersegurança."
   slogan = "todos os bits ligados."
   instagram = "https://www.instagram.com/0xflesch/"
   # true = carrega as fontes do Google Fonts em vez dos arquivos locais (não recomendado: mais uma requisição a terceiros)

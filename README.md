@@ -1,6 +1,6 @@
 # 0xFlesch · blog
 
-Documentação pessoal de estudos técnicos em cibersegurança. Site estático feito com [Hugo](https://gohugo.io): sem painel, sem banco de dados, sem rastreadores e sem fontes de terceiros.
+Estudo documentado em cibersegurança. Site estático feito com [Hugo](https://gohugo.io): sem painel, sem banco de dados, sem rastreadores e sem fontes de terceiros.
 
 ## Como publicar um post
 
