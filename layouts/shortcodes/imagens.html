@@ -1,0 +1,13 @@
+{{- /* Uso: {{< imagens arquivos="a.png, b.png" alts="texto a | texto b" legenda="..." >}} — imagens da pasta do post, lado a lado. */ -}}
+{{- $arquivos := split (.Get "arquivos") "," -}}
+{{- $alts := split (.Get "alts" | default "") "|" -}}
+<figure class="imagens">
+  <div class="imagens-grade" style="--colunas: {{ len $arquivos }}">
+  {{- range $i, $nome := $arquivos }}
+    {{- with $.Page.Resources.Get (trim $nome " ") }}
+    <img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="{{ trim (index $alts $i | default "") " " }}" loading="lazy">
+    {{- end }}
+  {{- end }}
+  </div>
+  {{ with .Get "legenda" }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>

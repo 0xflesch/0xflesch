@@ -1,0 +1,7 @@
+{{ define "main" }}
+<section class="bloco">
+  <p class="adesivo">{{ len .Pages }} registros</p>
+  <h1>Registros</h1>
+  {{ partial "lista.html" .Pages }}
+</section>
+{{ end }}

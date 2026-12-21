@@ -1,0 +1,11 @@
+{{ define "main" }}
+<section class="bloco">
+  <p class="adesivo">uma trilha por área de estudo</p>
+  <h1>Trilhas</h1>
+  <ul class="trilhas-lista">
+  {{ range .Data.Terms.Alphabetical }}
+    <li><a href="{{ .Page.RelPermalink }}"><span class="trilhas-nome">{{ .Page.LinkTitle }}</span><span class="trilhas-qtd">{{ .Count }} {{ cond (eq .Count 1) "registro" "registros" }}</span></a></li>
+  {{ end }}
+  </ul>
+</section>
+{{ end }}

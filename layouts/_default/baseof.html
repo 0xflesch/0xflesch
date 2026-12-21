@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="{{ site.Language.Locale }}">
+<head>
+{{ partial "head.html" . }}
+</head>
+<body>
+<a class="pular" href="#conteudo">pular para o conteúdo</a>
+{{ partial "topo.html" . }}
+<main id="conteudo">
+{{ block "main" . }}{{ end }}
+</main>
+{{ partial "rodape.html" . }}
+{{ $js := resources.Get "js/main.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+</body>
+</html>

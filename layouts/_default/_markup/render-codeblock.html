@@ -1,0 +1,5 @@
+{{- $rotulo := .Attributes.title | default .Type | default "texto" -}}
+<div class="codigo">
+  <div class="codigo-barra"><span>{{ $rotulo }}</span><button type="button" class="copiar" aria-label="Copiar este bloco">copiar</button></div>
+  {{- transform.Highlight .Inner .Type .Options }}
+</div>

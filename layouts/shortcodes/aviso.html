@@ -1,0 +1,4 @@
+<aside class="aviso" role="note">
+  <p class="aviso-titulo">{{ .Get "titulo" | default "atenção" }}</p>
+  {{ .Inner | .Page.RenderString (dict "display" "block") }}
+</aside>

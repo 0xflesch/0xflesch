@@ -1,0 +1,56 @@
+# 0xFlesch — configuração do blog
+# baseURL: endereço usado quando você roda o blog no seu computador (hugo server).
+# Na publicação pelo GitHub Pages o fluxo troca sozinho pelo endereço real do site.
+baseURL = "http://localhost:1313/"
+locale = "pt-BR"
+defaultContentLanguage = "pt"
+title = "0xFlesch"
+enableRobotsTXT = true
+summaryLength = 30
+
+[params]
+  descricao = "Documentação pessoal de estudos técnicos em cibersegurança."
+  slogan = "todos os bits ligados."
+  instagram = "https://www.instagram.com/0xflesch/"
+  # true = carrega as fontes do Google Fonts em vez dos arquivos locais (não recomendado: mais uma requisição a terceiros)
+  fontesCDN = false
+
+[taxonomies]
+  trilha = "trilhas"
+
+[[menus.main]]
+  name = "registros"
+  pageRef = "/posts"
+  weight = 10
+[[menus.main]]
+  name = "trilhas"
+  pageRef = "/trilhas"
+  weight = 20
+[[menus.main]]
+  name = "sobre"
+  pageRef = "/sobre"
+  weight = 30
+
+[markup.highlight]
+  noClasses = false
+  codeFences = true
+  guessSyntax = false
+
+[markup.goldmark.renderer]
+  unsafe = false
+
+[markup.goldmark.parser.attribute]
+  block = true
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+  taxonomy = ["HTML"]
+  term = ["HTML", "RSS"]
+
+[services.rss]
+  limit = 20
+
+[privacy]
+  [privacy.youtube]
+    privacyEnhanced = true

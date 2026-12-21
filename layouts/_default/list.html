@@ -1,0 +1,7 @@
+{{ define "main" }}
+<section class="bloco">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  {{ partial "lista.html" .Pages }}
+</section>
+{{ end }}

@@ -1,0 +1,8 @@
+{{ define "main" }}
+<section class="bloco">
+  <p class="adesivo">trilha</p>
+  <h1>{{ .Title }}</h1>
+  {{ partial "lista.html" .Pages }}
+  <p class="voltar"><a href="{{ "trilhas/" | relURL }}">← todas as trilhas</a></p>
+</section>
+{{ end }}

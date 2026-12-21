@@ -1,0 +1,11 @@
+{{ define "main" }}
+<article class="post">
+  <header class="post-cabeca">
+    {{ with .Params.adesivo }}<p class="adesivo">{{ . }}</p>{{ end }}
+    <h1>{{ .Title }}</h1>
+  </header>
+  <div class="texto">
+    {{ .Content }}
+  </div>
+</article>
+{{ end }}

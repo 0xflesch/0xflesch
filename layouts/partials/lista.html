@@ -1,0 +1,12 @@
+<ol class="registros">
+{{ range . }}
+  <li class="registro">
+    <p class="registro-num">#{{ printf "%02d" (int .Params.registro) }}</p>
+    <div>
+      <h3 class="registro-titulo"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+      <p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02/01/2006" }}</time>{{ with .GetTerms "trilhas" }}<span class="trilhas">{{ range . }}<a class="trilha" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}</span>{{ end }}</p>
+      {{ with .Description }}<p class="resumo">{{ . }}</p>{{ end }}
+    </div>
+  </li>
+{{ end }}
+</ol>

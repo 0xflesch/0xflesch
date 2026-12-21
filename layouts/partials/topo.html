@@ -1,0 +1,12 @@
+<header class="topo">
+  <div class="topo-dentro">
+    <a class="marca" href="{{ "/" | relURL }}" aria-label="{{ site.Title }}, página inicial">
+      {{ partial "logo.html" . }}
+      <span class="marca-nome" aria-hidden="true"><span class="marca-tag">0x</span>FLESCH</span>
+    </a>
+    <nav class="menu" aria-label="Principal">
+      {{ range site.Menus.main }}<a href="{{ .URL }}"{{ if or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) }} aria-current="page"{{ end }}>{{ .Name }}</a>{{ end }}
+      <a href="{{ "index.xml" | relURL }}">rss</a>
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,17 @@
+{{- /* Lista automaticamente todo arquivo que estiver na pasta do post (menos o index.md), com tamanho e SHA-256. */ -}}
+{{ $arquivos := sort .Resources "Name" }}
+{{ with $arquivos }}
+<section class="arquivos" aria-labelledby="t-arquivos">
+  <h2 id="t-arquivos">Arquivos</h2>
+  <p>Tudo o que aparece no texto, para baixar e rodar. Confira a integridade com <code>sha256sum</code>.</p>
+  <ul>
+  {{ range . }}
+    {{ $bytes := len .Content }}
+    <li>
+      <p class="arquivo-linha"><a href="{{ .RelPermalink }}" download>{{ .Name }}</a><span class="arquivo-tam">{{ if ge $bytes 1048576 }}{{ lang.FormatNumber 1 (div (float $bytes) 1048576) }} MB{{ else if ge $bytes 1024 }}{{ lang.FormatNumber 1 (div (float $bytes) 1024) }} KB{{ else }}{{ $bytes }} B{{ end }}</span></p>
+      <p class="arquivo-hash"><span class="rotulo">sha256</span> <code>{{ .Content | sha256 }}</code></p>
+    </li>
+  {{ end }}
+  </ul>
+</section>
+{{ end }}

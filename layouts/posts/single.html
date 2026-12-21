@@ -1,0 +1,24 @@
+{{ define "main" }}
+<article class="post">
+  <header class="post-cabeca">
+    <p class="adesivo">registro #{{ printf "%02d" (int .Params.registro) }}{{ range .GetTerms "trilhas" }} · {{ .LinkTitle }}{{ end }}</p>
+    <h1>{{ .Title }}</h1>
+    <p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02/01/2006" }}</time> · {{ .ReadingTime }} min de leitura{{ with .Params.trilhaSonora }} · <span class="trilha-sonora">trilha sonora: {{ . }}</span>{{ end }}</p>
+    {{ with .Description }}<p class="post-resumo">{{ . }}</p>{{ end }}
+  </header>
+  {{ if gt (len .TableOfContents) 80 }}
+  <details class="indice">
+    <summary>índice</summary>
+    {{ .TableOfContents }}
+  </details>
+  {{ end }}
+  <div class="texto">
+    {{ .Content }}
+  </div>
+  {{ partial "arquivos.html" . }}
+  <nav class="vizinhos" aria-label="Outros registros">
+    {{ with .PrevInSection }}<a class="ant" href="{{ .RelPermalink }}"><span>← anterior</span>{{ .Title }}</a>{{ end }}
+    {{ with .NextInSection }}<a class="prox" href="{{ .RelPermalink }}"><span>próximo →</span>{{ .Title }}</a>{{ end }}
+  </nav>
+</article>
+{{ end }}
