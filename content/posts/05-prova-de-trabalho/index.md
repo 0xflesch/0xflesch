@@ -2,6 +2,7 @@
 title: "Todos os bits desligados."
 date: 2026-12-20T14:00:00-03:00
 registro: 5
+aliases: ["/05/"]
 trilhas: ["cripto"]
 trilhaSonora: "21st Century (Digital Boy) — Bad Religion"
 description: "Minerei um bloco cujo hash começa com seis zeros (9.130.732 tentativas) e recalculei o hash do primeiro bloco do Bitcoin a partir dos 80 bytes do cabeçalho. Prova de trabalho, sem conversa de preço."

@@ -39,6 +39,7 @@ Não precisa saber git para isso: no site do GitHub, abra a pasta `content/posts
 - **Aviso em destaque:** `{{</* aviso titulo="cuidado" */>}}texto{{</* /aviso */>}}`
 - **Imagens lado a lado:** `{{</* imagens arquivos="a.png, b.png" alts="descrição a | descrição b" legenda="..." */>}}`
 - **Link para outro post:** `[registro #03]({{</* relref "/posts/03-165-bytes" */>}})`
+- **Atalho curto:** a linha `aliases: ["/06/"]` no cabeçalho faz `0xflesch.github.io/06` abrir o post. É o endereço que vai no Instagram.
 - **Agendar:** coloque uma `date` no futuro. O post só aparece depois dessa data; o site se regenera todo dia às 09:00 (Brasília).
 - **Rascunho:** `draft: true` no cabeçalho esconde o post do site publicado.
 

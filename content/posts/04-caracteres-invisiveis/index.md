@@ -2,6 +2,7 @@
 title: "Esta frase esconde 120 caracteres."
 date: 2026-12-20T13:00:00-03:00
 registro: 4
+aliases: ["/04/"]
 trilhas: ["privacidade", "forense"]
 trilhaSonora: "Know Your Enemy — Green Day"
 description: "Caracteres de largura zero viram zeros e uns que ninguém vê, sobrevivem ao copiar e colar e podem marcar um texto com a identidade de quem o recebeu. Como funciona, como detectar e como limpar."

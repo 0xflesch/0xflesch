@@ -2,6 +2,7 @@
 title: "Cifrei meu logo. Ele continuou lá."
 date: 2026-12-20T11:00:00-03:00
 registro: 2
+aliases: ["/02/"]
 trilhas: ["cripto"]
 trilhaSonora: "Pretty Vacant — Sex Pistols"
 description: "AES é seguro. AES no modo errado, não. Cifrei a mesma imagem com AES-ECB e AES-CTR, com a mesma chave, e contei os blocos: 51 diferentes contra 15.552."

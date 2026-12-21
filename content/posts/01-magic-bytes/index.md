@@ -2,6 +2,7 @@
 title: "Arquivos mentem o nome. Os bytes, não."
 date: 2026-12-20T10:00:00-03:00
 registro: 1
+aliases: ["/01/"]
 trilhas: ["forense"]
 trilhaSonora: "Original Prankster — The Offspring"
 description: "Abri um .mp3 em hexadecimal e ele entregou o formato, a versão, o tamanho da etiqueta, o título da música e até a taxa de bits, tudo nos primeiros 69 bytes."

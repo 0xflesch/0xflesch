@@ -2,6 +2,7 @@
 title: "165 bytes. Um programa inteiro."
 date: 2026-12-20T12:00:00-03:00
 registro: 3
+aliases: ["/03/"]
 trilhas: ["reversa", "linux"]
 trilhaSonora: "Punks Not Dead — The Exploited"
 description: "Montei byte a byte um executável Linux que imprime “punks not dead”. Sem compilador, sem libc, sem main: cabeçalho, 30 bytes de código e o texto. O arquivo inteiro cabe numa tela."
